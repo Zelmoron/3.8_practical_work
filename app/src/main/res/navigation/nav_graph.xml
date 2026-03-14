@@ -36,7 +36,15 @@
         <action
             android:id="@+id/action_blankFragment3_to_main2Activity"
             app:destination="@id/main2Activity" />
+        <action
+            android:id="@+id/action_blankFragment3_to_blankFragment6"
+            app:destination="@id/blankFragment6" />
     </fragment>
+    <fragment
+        android:id="@+id/blankFragment6"
+        android:name="ru.samsung.itschool.myapplication.BlankFragment6"
+        android:label="fragment6"
+        tools:layout="@layout/fragment6" />
     <fragment
         android:id="@+id/blankFragment4"
         android:name="ru.samsung.itschool.myapplication.BlankFragment4"
